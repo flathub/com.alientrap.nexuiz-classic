@@ -4,7 +4,9 @@ runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: nexuiz
 finish-args:
-  - --device=all
+  - --device=dri
+  - --device=input
+  - --device-if=all:!has-input-device
   - --socket=pulseaudio
   - --socket=wayland
   - --socket=fallback-x11
